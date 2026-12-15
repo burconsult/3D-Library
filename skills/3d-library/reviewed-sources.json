@@ -1,0 +1,41 @@
+{
+  "reviewed": "2026-12-15",
+  "scope": "Topic comparison only. Git blob IDs identify the files read. No upstream executable, skill text or asset imported.",
+  "files": [
+    {
+      "file": "https://github.com/CloudAI-X/threejs-skills/blob/main/skills/threejs-lighting/SKILL.md",
+      "git_blob": "49370e6e1c9a73096e3089c78246b826fb572cdf",
+      "topic": "Light types, environment lighting and probes"
+    },
+    {
+      "file": "https://github.com/czlonkowski/blender-web-3d-skill/blob/main/plugins/blender-web-3d/skills/blender-web-3d/SKILL.md",
+      "git_blob": "f8af9434d1200c15a7f2dac5b8f031995dd850aa",
+      "topic": "Scripted modelling, viewer and export handoff"
+    },
+    {
+      "file": "https://github.com/cesartevisual/threejs-skills/blob/main/skills/threejs-webgpu/SKILL.md",
+      "git_blob": "0f21f1dfe3388b3eb1c6b62604d403317ce27e3e",
+      "topic": "Backend migration and shader portability"
+    },
+    {
+      "file": "https://github.com/emiliodominguez/threejs-skills/blob/main/skills/threejs-model-inspect/SKILL.md",
+      "git_blob": "1e119d950e593fcf122f3da01a19eb2df4963cca",
+      "topic": "Model inspection before writing viewer code"
+    },
+    {
+      "file": "https://github.com/scenario-labs/skills/blob/main/skills/dcc/blender/scenario-blender-expert/SKILL.md",
+      "git_blob": "6a1b77dd5253c9ed1295ae1c5e64f58809894788",
+      "topic": "Blender modelling and preflight"
+    },
+    {
+      "file": "https://github.com/EL4CTEO/blender-skills/blob/main/README.md",
+      "git_blob": "cc90f580f53c9a8113cc2ec78c30e89a1516188b",
+      "topic": "Blender workflow coverage and headless tooling"
+    },
+    {
+      "file": "https://github.com/wolffe/three.js-skills/blob/master/README.md",
+      "git_blob": "4cef7ea4e0534f9e19202d3faa52f789f9a210ca",
+      "topic": "Specialist scene, water and procedural modelling coverage"
+    }
+  ]
+}

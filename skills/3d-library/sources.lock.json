@@ -1,0 +1,5 @@
+{
+  "references/native/path-tracing/transport.cpp": "63612f2358660c891fa2b35750cbd7f2434074292a03273bbd2cf3bb1bc29a80",
+  "scripts/courtyard.py": "a948c88fba0889faf5e1bb29854de9f279ece5161e2f7602054594d530c14df8",
+  "scripts/inspect_gltf.py": "7ad08be96f94eb9bc3ddcefa5cba833e577dade554ae1b2b8f8fcd45cdb353df"
+}

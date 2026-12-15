@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Library"
+  short_description: "Build and verify models, scenes, lighting and renderers"
+  default_prompt: "Use $3d-library to build this scene in the existing stack and check the result from the intended viewpoints."

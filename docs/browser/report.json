@@ -1,0 +1,43 @@
+{
+  "chromium": "159.0.8154.6",
+  "runs": [
+    {
+      "renderer": "WebGLRenderer",
+      "backend": "WebGL2",
+      "context": "WebGL2RenderingContext",
+      "three": "187",
+      "meshes": 19,
+      "materials": 8,
+      "vertices": 147760,
+      "triangles": 96776,
+      "withoutShadows": {
+        "calls": 19,
+        "triangles": 96776
+      },
+      "withShadows": {
+        "calls": 38,
+        "triangles": 193552
+      },
+      "image": "WebGL2.png"
+    },
+    {
+      "renderer": "WebGPURenderer",
+      "backend": "WebGPU",
+      "context": "GPUCanvasContext",
+      "three": "187",
+      "meshes": 19,
+      "materials": 8,
+      "vertices": 147760,
+      "triangles": 96776,
+      "withoutShadows": {
+        "calls": 20,
+        "triangles": 96777
+      },
+      "withShadows": {
+        "calls": 39,
+        "triangles": 193553
+      },
+      "image": "WebGPU.png"
+    }
+  ]
+}
