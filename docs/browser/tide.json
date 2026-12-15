@@ -1,0 +1,17 @@
+{
+  "three": "187",
+  "backend": "WebGPU",
+  "context": "GPUCanvasContext",
+  "duration": 6,
+  "width": 1280,
+  "height": 720,
+  "pixelRatio": 2,
+  "chromium": "159.0.8154.6",
+  "fps": 24,
+  "frames": 144,
+  "step": 1,
+  "repeatedFrames": [
+    0,
+    36
+  ]
+}

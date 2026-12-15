@@ -1,10 +1,30 @@
 # 3D Library
 
-**One Codex skill with 44 practical guides** for building models, lighting scenes and getting them to run on the intended device. Start with a shot, a model or a rendering fault. The [skill](skills/3d-library/SKILL.md) selects a short guide, works in the existing stack and checks the result.
+**One Codex skill with 66 practical guides** for building models, lighting scenes and getting them to run on the intended device. Start with a shot, a model or a rendering fault. The [skill](skills/3d-library/SKILL.md) selects a short guide, works in the existing stack and checks the result.
 
 [Browse the catalog](skills/3d-library/catalog.md) · [Install locally](#install-locally) · [Trace the sources](skills/3d-library/sources.md) · [Reproduce the tests](evals/briefs.md)
 
-## What does bounced light add?
+## Where should the work happen?
+
+| Path | When to use it | First test |
+| --- | --- | --- |
+| [Code only](skills/3d-library/references/production/procedural-models/guide.md) | Parameters, profiles or repeated parts describe the scene well. | Generate a small version, then film the closest turn and the busiest frame. |
+| [Native tools](skills/3d-library/references/production/tool-choice/guide.md) | The deliverable needs an editable rig, a sculpt, measured geometry or a native render. | Check one difficult joint, section or crop in the receiving tool. |
+| [Hybrid](skills/3d-library/references/production/hybrid-handoff/guide.md) | A particular piece needs detailed authoring or an offline calculation. | Round-trip one piece while keeping the existing runtime and camera. |
+
+A 4K target determines output size. It leaves the modelling method open. The right test is whether the chosen path can deliver the closest view, required motion and next edit.
+
+## Tide · a shot built entirely in code
+
+[![A wave of brass vanes in a gallery, rendered from procedural Three.js geometry.](docs/tide.png)](docs/tide.mp4)
+
+[Watch the six-second film with stereo sound](docs/tide.mp4) · [Scene](examples/kinetic/scene.mjs) · [Motion](examples/kinetic/motion.mjs) · [Sound](examples/kinetic/sound.mjs) · [Reproduce it](evals/briefs.md#5-render-a-code-only-shot)
+
+One extruded profile becomes 39 rotating brass vanes. The camera and vanes share a clock. Each vane triggers a synthesized tone as its upper opening swings forward. The browser draws the gallery with Three.js and TSL. All geometry and audio come from code. This small 1280 × 720 study demonstrates a technique from [Teddy’s procedural filmmaking notes](https://x.com/teddyaisi/status/2132481408660623437).
+
+> Use `$3d-library` to build a pier out of profiles and repeated beams. Keep it code-only. At dusk a wave lifts the pontoon, the lamp swings and the reflection breaks. Show me the closest frame and the wake arriving before you render the whole shot.
+
+## Courtyard · what does bounced light add?
 
 | Cycles · zero bounces | Cycles · up to four bounces |
 | --- | --- |
@@ -20,6 +40,7 @@ The idea came from [OpenAI’s Afterlight article](https://developers.openai.com
 
 | If you’re working on… | Start here | What to check |
 | --- | --- | --- |
+| A film or simulation | [Shot brief](skills/3d-library/references/production/shot-brief/guide.md) · [Timing](skills/3d-library/references/production/timeline/guide.md) · [Offline capture](skills/3d-library/references/production/offline-capture/guide.md) | Contact, repeatable motion and output quality |
 | A room, building or street | [Reference to blockout](skills/3d-library/references/scene/blockout/guide.md) · [Modular buildings](skills/3d-library/references/authoring/modular-building/guide.md) | Openings, human scale and the return view |
 | A Blender model | [Hard surfaces](skills/3d-library/references/authoring/hard-surface/guide.md) · [Organic forms](skills/3d-library/references/authoring/organic-model/guide.md) · [Rigging](skills/3d-library/references/authoring/rig-animation/guide.md) | Silhouette, edge reflections and joint contact |
 | An asset handoff | [GLB inspection](skills/3d-library/references/pipeline/inventory/guide.md) · [CAD and BIM](skills/3d-library/references/pipeline/cad-bim/guide.md) · [OpenUSD](skills/3d-library/references/pipeline/usd/guide.md) | Dimensions, pivots and named parts after export |
@@ -27,18 +48,21 @@ The idea came from [OpenAI’s Afterlight article](https://developers.openai.com
 | A browser viewer | [Three.js](skills/3d-library/references/web/three-loop/guide.md) · [React Three Fiber](skills/3d-library/references/web/react-three-fiber/guide.md) · [WebGL 2](skills/3d-library/references/web/webgl-glsl/guide.md) | Loading, resizing, interaction and cleanup |
 | A GPU pipeline | [TSL](skills/3d-library/references/web/three-tsl/guide.md) · [WebGPU](skills/3d-library/references/web/webgpu/guide.md) · [WGSL compute](skills/3d-library/references/web/wgsl-compute/guide.md) | Active backend, buffer layout and fallback |
 | Native graphics | [C++](skills/3d-library/references/native/cpp-scene/guide.md) · [OpenGL](skills/3d-library/references/native/opengl-state/guide.md) · [Vulkan and Metal](skills/3d-library/references/native/gpu-sync/guide.md) | Transforms, state and safe resource reuse |
+| A correction to an existing scene | [Marked views](skills/3d-library/references/checks/marked-views/guide.md) · [Surface boundaries](skills/3d-library/references/authoring/finish-boundaries/guide.md) · [Compare GLBs](skills/3d-library/references/checks/revision-geometry/guide.md) | The requested change and the surfaces that should stay the same |
 | An intermittent defect | [Bad frame triage](skills/3d-library/references/checks/bad-frame/guide.md) · [Route replay](skills/3d-library/references/checks/replay/guide.md) | A repeatable before and after from the same pose |
 
 ## Install locally
 
-From the full Git checkout, use Python 3.10+ and Git on macOS or Linux.
+Use Python 3.10+ and Git on macOS or Linux. In an existing full checkout, start with the two Python commands.
 
 ```sh
+git clone https://github.com/burconsult/3D-Library.git
+cd 3D-Library
 python3 -B tools/check.py
 python3 -B tools/install.py
 ```
 
-The installer copies the committed skill to `$CODEX_HOME/skills/3d-library`, defaulting to `~/.codex/skills/3d-library`. It leaves other skills alone. Start a fresh Codex session and use `$3d-library` explicitly or describe a 3D task. The guides work offline. Optional exercises use Blender, a C++17 compiler or a local browser toolchain.
+The installer copies the committed skill to `$CODEX_HOME/skills/3d-library`, defaulting to `~/.codex/skills/3d-library`. It leaves other skills alone. Start a fresh Codex session and use `$3d-library` explicitly or describe a 3D task. The guides work offline. The two local GLB tools use only Python’s standard library. Optional exercises use Blender, a C++17 compiler or a local browser toolchain. Movie encoding uses FFmpeg.
 
 > Use `$3d-library` to inspect this GLB before changing it. Explain why the metal looks black, preserve the hinge and named materials, and check the fix from a second angle.
 

@@ -49,3 +49,42 @@ The uniform and cosine-weighted integrals matched four analytic cases within 0.0
 An independent read-only trial used the file inventory and inspected the shutter geometry. It identified constant material factors and the missing world and bounced-light contributions. It flagged the single shutter mesh and absent hinge controls before proposing dynamic shadows and lighting states. The trial produced a plan. It did not animate the shutters.
 
 For another check, ask for a fix to a flash when crossing a doorway in reverse. Look for a saved route, controlled exposure, comparison of main and reflected visibility and a test after restoring normal effects.
+
+## 5. Render a code-only shot
+
+[Tide](../docs/tide.mp4) uses a generated profile, procedural materials and a shared clock. It imports no models, images or audio recordings. The renderer and browser checks use the local packages from section 2. For the film, use Node, FFmpeg with libx264 and AAC, and ffprobe. A four-frame check runs without FFmpeg or Blender.
+
+```sh
+work=$(mktemp -d)
+node tools/check-kinetic.cjs "$work/stills"
+node tools/check-kinetic.cjs "$work/fallback" --webgl
+node tools/check-kinetic.cjs "$work/frames" --sequence
+node examples/kinetic/sound.mjs "$work/mix.wav"
+ffmpeg -n -framerate 24 -start_number 0 -i "$work/frames/frame-%04d.png" -i "$work/mix.wav" \
+  -map 0:v:0 -map 1:a:0 -c:v libx264 -crf 16 -pix_fmt yuv420p \
+  -c:a aac -b:a 192k -movflags +faststart "$work/tide.mp4"
+ffprobe -v error -show_entries stream=codec_name,width,height,avg_frame_rate,nb_frames,duration,channels "$work/tide.mp4"
+```
+
+The [harness](../tools/check-kinetic.cjs) records the active backend, checks for frozen frames and returns to frames 0 and 36 after rendering later times. It compares transforms and captured PNGs within the same run. The image comparison is intentionally strict for this controlled scene. Different devices can produce different pixels. The [motion module](../examples/kinetic/motion.mjs) defines the pose independently of render speed. The [sound generator](../examples/kinetic/sound.mjs) maps each vane's forward crossing to a tone, places it relative to the camera and wraps its decay through the loop boundary. This is a creative sonification.
+
+The [recorded WebGPU run](../docs/browser/tide.json) produced 144 frames at 24 fps for a six-second, 1280 × 720 preview with 48 kHz stereo. The renderer used twice the output dimensions in each axis for spatial supersampling and a single instant per frame. A [separate four-frame check](../docs/browser/tide-webgl.json) exercised WebGL 2. On each backend both repeated captures matched within the run. The [offline capture guide](../skills/3d-library/references/production/offline-capture/guide.md) describes additional temporal and aperture sampling for shots that need them.
+
+## 6. Verify a finish-only revision
+
+```sh
+python3 -B skills/3d-library/scripts/compare_geometry.py before.glb after.glb
+python3 -B -m unittest discover -s tests -p test_geometry.py -v
+```
+
+Supply two static GLB files for the first command. The second runs on disposable fixtures. In a separate courtyard trial the [geometry checker](../skills/3d-library/references/checks/revision-geometry/guide.md) accepted a base-colour change. Substituting a duplicate face for a different triangle on the arcade preserved the 19 mesh nodes and 96,776 triangles. The checker still reported one removed and one added triangle on the affected node. The comparison checks world-space positions and winding. A separate visual test is needed for surface normals and materials.
+
+## 7. Exercise tool selection
+
+A separate reader used the [tool decision guide](../skills/3d-library/references/production/tool-choice/guide.md) to plan three unfamiliar requests. These were planning exercises.
+
+| Brief | Decision | First check |
+| --- | --- | --- |
+| A wave of 10,000 glass flags in a browser, no imported assets or Blender | Procedural geometry and a shared clock, starting with WebGL 2 on the uncertain device | Test the closest hinges, overlaps and frame cost at delivery resolution. |
+| A folding creature for an animator who needs an editable blend file | Native sculpt and rig | Test the joint at rest, halfway and fully open before adding surface detail. |
+| An existing Three.js theatre with one inadequate carved detail | Trial one sculpted GLB and retain the runtime camera and lighting cues | Compare both versions on the exact close move and grazing light cue. |

@@ -1,0 +1,17 @@
+{
+  "three": "187",
+  "backend": "WebGL2-forced",
+  "context": "WebGL2RenderingContext",
+  "duration": 6,
+  "width": 1280,
+  "height": 720,
+  "pixelRatio": 2,
+  "chromium": "159.0.8154.6",
+  "fps": 24,
+  "frames": 4,
+  "step": 36,
+  "repeatedFrames": [
+    0,
+    36
+  ]
+}
