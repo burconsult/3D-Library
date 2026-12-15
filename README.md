@@ -58,13 +58,15 @@ The idea came from [OpenAI’s Afterlight article](https://developers.openai.com
 Use Python 3.10+ and Git on macOS or Linux. In an existing full checkout, start with the two Python commands.
 
 ```sh
-git clone https://github.com/burconsult/3D-Library.git
-cd 3D-Library
-python3 -B tools/check.py
+git clone https://github.com/burconsult/3D-Library.git &&
+cd 3D-Library &&
+python3 -B tools/check.py &&
 python3 -B tools/install.py
 ```
 
-The installer copies the committed skill to `$CODEX_HOME/skills/3d-library`, defaulting to `~/.codex/skills/3d-library`. It leaves other skills alone. Start a fresh Codex session and use `$3d-library` explicitly or describe a 3D task. The guides work offline. The two local GLB tools use only Python’s standard library. Optional exercises use Blender, a C++17 compiler or a local browser toolchain. Movie encoding uses FFmpeg.
+The installer copies the committed skill to `~/.codex/skills/3d-library`. If you set `CODEX_HOME`, use an absolute path. The skill then goes in `$CODEX_HOME/skills/3d-library`. It leaves other skills alone. Start a fresh Codex session and use `$3d-library` explicitly or describe a 3D task.
+
+The guides work offline. The two local GLB tools use only Python’s standard library. Optional exercises use Blender, a C++17 compiler or a local browser toolchain. Movie encoding uses FFmpeg.
 
 > Use `$3d-library` to inspect this GLB before changing it. Explain why the metal looks black, preserve the hinge and named materials, and check the fix from a second angle.
 

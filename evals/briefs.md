@@ -1,6 +1,6 @@
 # Reproduce the checks
 
-Run the commands from the repository root. Use a new temporary directory for generated work. The PNGs in this checkout came from the original courtyard generator on 15 December 2026.
+Run the commands from the repository root. Use a new temporary directory for generated work. Blender rendered the two Courtyard stills in section 1 on 15 December 2026. The browser checks in sections 2 and 5 produced the Three.js views of Courtyard and Tide.
 
 ## 1. Build a lit model
 
@@ -53,6 +53,8 @@ For another check, ask for a fix to a flash when crossing a doorway in reverse. 
 ## 5. Render a code-only shot
 
 [Tide](../docs/tide.mp4) uses a generated profile, procedural materials and a shared clock. It imports no models, images or audio recordings. The renderer and browser checks use the local packages from section 2. For the film, use Node, FFmpeg with libx264 and AAC, and ffprobe. A four-frame check runs without FFmpeg or Blender.
+
+To reproduce the [README still](../docs/tide.png), run the first browser check below with WebGPU and open `$work/stills/frame-0036.png`. Frame 36 falls 1.5 seconds into the shot at 24 fps.
 
 ```sh
 work=$(mktemp -d)
