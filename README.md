@@ -32,6 +32,8 @@ One extruded profile becomes 39 rotating brass vanes. The camera and vanes share
 
 Follow the curved edge of the sunlight on the floor. It stays put. The wall above the bench takes on the colour of the paving. Both renders use the same camera, exposure, sky, sun and geometry. The comparison includes glossy reflections as well as diffuse bounce.
 
+The [Design Library](https://github.com/burconsult/Design-Library) puts these frames in a [comparison slider](https://github.com/burconsult/Design-Library/blob/main/examples/README.md#courtyard). Move the divider across the vase to see where the reflected light reaches the grooves.
+
 The idea came from [OpenAI’s Afterlight article](https://developers.openai.com/blog/building-afterlight-with-astra). The [courtyard](skills/3d-library/scripts/courtyard.py) is an original Blender scene you can rebuild and change. Its GLB exports the camera, sun, geometry and materials. The [browser comparison](evals/briefs.md) shows what still needs lighting in Three.js.
 
 > Use `$3d-library` to build a walkable ceramics gallery from this plan. Keep the Three.js renderer. Let me try the route through the arches early. The shutters will open, so show me which light can be baked and what must change as they move.
