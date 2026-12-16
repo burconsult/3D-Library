@@ -15,6 +15,7 @@ Choose the first unresolved decision. Each guide includes a small trial, an obse
 | Guide | Use it to |
 | --- | --- |
 | [Tool choice](references/production/tool-choice/guide.md) | Choose code alone, a native tool or a hybrid from a specific deliverable or observed failure. |
+| [Art direction](references/production/art-direction/guide.md) | Decide what can be strange. Test mass, negative space, proportion and colour in the composed shot. |
 | [Physical shot brief](references/production/shot-brief/guide.md) | Describe a place, a moving event and a visible consequence. |
 | [Procedural modelling](references/production/procedural-models/guide.md) | Generate profiles, sweeps and repeated assemblies from shared dimensions. |
 | [Flocks and crowds](references/production/large-groups/guide.md) | Choose a motion field, local simulation or GPU compute for moving populations. |

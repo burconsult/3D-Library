@@ -1,6 +1,6 @@
 # 3D Library
 
-**One Codex skill with 66 practical guides** for building models, lighting scenes and getting them to run on the intended device. Start with a shot, a model or a rendering fault. The [skill](skills/3d-library/SKILL.md) selects a short guide, works in the existing stack and checks the result.
+**One Codex skill with 67 practical guides** for building models, lighting scenes and getting them to run on the intended device. Start with a shot, a model or a rendering fault. The [skill](skills/3d-library/SKILL.md) selects a short guide, works in the existing stack and checks the result.
 
 [Browse the catalog](skills/3d-library/catalog.md) · [Install locally](#install-locally) · [Trace the sources](skills/3d-library/sources.md) · [Reproduce the tests](evals/briefs.md)
 
@@ -39,6 +39,12 @@ The [Design Library](https://github.com/burconsult/Design-Library) puts these fr
 The idea came from [OpenAI’s Afterlight article](https://developers.openai.com/blog/building-afterlight-with-astra). The [courtyard](skills/3d-library/scripts/courtyard.py) is an original Blender scene you can rebuild and change. Its GLB exports the camera, sun, geometry and materials. The [browser comparison](evals/briefs.md) shows what still needs lighting in Three.js.
 
 > Use `$3d-library` to build a walkable ceramics gallery from this plan. Keep the Three.js renderer. Let me try the route through the arches early. The shutters will open, so show me which light can be baked and what must change as they move.
+
+## How strange can the scene get?
+
+“Give the glaze a little character” keeps the experiment on the surface. “Go totally nuts with the light, but keep the model and camera” opens up the whole lighting design. The [art direction guide](skills/3d-library/references/production/art-direction/guide.md) starts from your brief and asks how far to go only when an open question would change the build.
+
+Consider **Night Garden**. On the Design Library poster, visitors choose 20:00, 21:00 or 22:00. The bud stays closed while its shadow blooms. In 3D, try casting the shadow with a second flower hidden from the camera. Compare a centred bud with a golden-section split. Can the petals spread into empty space without touching the title? Check the silhouette in greyscale before choosing the colour of the light.
 
 ## Find a starting point
 

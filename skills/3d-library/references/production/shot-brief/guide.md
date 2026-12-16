@@ -4,6 +4,8 @@ Write a short brief around the observer, the event and the trace it leaves behin
 
 Pick a small number of uncertainties that could change the build. Look up a real mechanism, scale reference or material response when it matters. Translate each into something inspectable. Which way does a flexible part bend? Where does runoff start? What moves first when the wave hits? Give a continuous camera somewhere to stand, near objects for parallax and a subject that remains readable.
 
+For an invented world, include the [exception to ordinary physics](../art-direction/guide.md) if there is one. Describe its first visible effect, what remains ordinary and what evidence it leaves. Keep the same rule in a still, a second angle or a handoff.
+
 ## Try it
 
 > Make a continuous dusk shot from the end of a timber ferry landing. The camera starts beside a wet bollard. A departing ferry pulls the line taut, a deckhand releases it and the slack line settles on the boards. The first wake lifts the pontoon a moment later. Light from the waiting shelter breaks across the ripples. Let us hear the departing engine fall away behind the camera. Deliver a browser scene with no downloaded models.

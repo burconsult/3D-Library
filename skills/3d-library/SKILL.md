@@ -1,6 +1,6 @@
 ---
 name: 3d-library
-description: Build, light, animate, render or debug 3D models, buildings, cameras, procedural scenes and individual cinematic shots. Use for code-only 3D, Blender, glTF/GLB, Three.js, WebGL, WebGPU, shaders and native C++ graphics. Skip page layout and editing already rendered footage.
+description: Build, light, animate, render or debug 3D models, buildings, cameras, procedural scenes and individual cinematic shots. Use for 3D art direction, composition, code-only 3D, Blender, glTF/GLB, Three.js, WebGL, WebGPU, shaders and native C++ graphics. Skip page layout and editing already rendered footage.
 ---
 
 # 3D Library
@@ -8,6 +8,12 @@ description: Build, light, animate, render or debug 3D models, buildings, camera
 Start with the requested artifact, closest view, motion and next edit. Preserve required tools, source dimensions, bindings and asset restrictions. For a repair, reproduce the failing view. For a new scene, prove the hardest shot or interaction early. A plan or critique can stay read-only.
 
 A standalone rendered shot can finish here. For a shot in a larger edit, take the frame rate, usable frame range, extra frames for transitions and sync cues from the edit. For a web viewer, test the camera in the actual container. When available, use Video Library for assembly and Design Library for page layout and controls.
+
+## Set the visual direction
+
+Infer creative freedom from the user's intent, including limits and negation. Keep repairs local. A little spice can change a finish or gesture. A rethink can change the viewpoint or construction. “Go totally nuts” invites an original rule for how the world works. Keep the experiment inside the requested scope. If entrusted with the choice, choose. Ask once across libraries only if the ambiguity materially changes the build. Offer concrete alternatives for this scene.
+
+For a fresh concept, first sketch different possibilities from the object's specific construction, use or setting. Borrow methods from examples and leave their motifs behind. For new visual work or critique use [art direction](references/production/art-direction/guide.md). Check silhouette, proportion, negative space, light and colour in the projected frame. Carry the agreed purpose, constraints, premise and observable consequence across media. Test the most unfamiliar part early.
 
 ## Choose the production path
 

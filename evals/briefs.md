@@ -90,3 +90,13 @@ A separate reader used the [tool decision guide](../skills/3d-library/references
 | A wave of 10,000 glass flags in a browser, no imported assets or Blender | Procedural geometry and a shared clock, starting with WebGL 2 on the uncertain device | Test the closest hinges, overlaps and frame cost at delivery resolution. |
 | A folding creature for an animator who needs an editable blend file | Native sculpt and rig | Test the joint at rest, halfway and fully open before adding surface detail. |
 | An existing Three.js theatre with one inadequate carved detail | Trial one sculpted GLB and retain the runtime camera and lighting cues | Compare both versions on the exact close move and grazing light cue. |
+
+## 8. Give the lighting designer a free hand
+
+On 17 December 2026, two independent readers tried the same brief using successive drafts of [Art direction](../skills/3d-library/references/production/art-direction/guide.md). These were written proposals. No CAD file or render was involved.
+
+> Go absolutely bonkers with the lighting. Keep the kettle, finish, white backdrop, fixed camera and 4:5 crop. Leave the top left clear for the title.
+
+The first pitch echoed the draft’s shadow example. The kettle stood upright while its shadow poured. We moved the example out of the guide and asked readers to start with the object’s own details. The second pitch made the panes of a reflected kitchen window break into bubbles as they rose towards the lid. It proposed testing the reflection against a plain window at the same exposure, then checking recognition at phone size. This pair shows two possible treatments. It cannot tell us how often the guide influences a pitch.
+
+In a separate repair brief, the shadows “go absolutely wild” as an exhibition model rotates. The reader suggested replaying the failing angle with the camera fixed and checking whether the light or its target turned with the model. The requested outcome stayed the original look.
