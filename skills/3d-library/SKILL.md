@@ -1,11 +1,13 @@
 ---
 name: 3d-library
-description: Build, light, animate or debug 3D models, buildings, procedural scenes, cinematic shots and renderers. Use for code-only 3D, Blender, glTF/GLB, Three.js, WebGL, WebGPU, shaders and native C++ graphics. Skip flat interface styling and unrelated programming.
+description: Build, light, animate, render or debug 3D models, buildings, cameras, procedural scenes and individual cinematic shots. Use for code-only 3D, Blender, glTF/GLB, Three.js, WebGL, WebGPU, shaders and native C++ graphics. Skip page layout and editing already rendered footage.
 ---
 
 # 3D Library
 
 Start with the requested artifact, closest view, motion and next edit. Preserve required tools, source dimensions, bindings and asset restrictions. For a repair, reproduce the failing view. For a new scene, prove the hardest shot or interaction early. A plan or critique can stay read-only.
+
+A standalone rendered shot can finish here. For a shot in a larger edit, take the frame rate, usable frame range, extra frames for transitions and sync cues from the edit. For a web viewer, test the camera in the actual container. When available, use Video Library for assembly and Design Library for page layout and controls.
 
 ## Choose the production path
 

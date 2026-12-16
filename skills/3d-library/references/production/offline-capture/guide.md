@@ -8,6 +8,8 @@ For optical depth of field, sample a lens disk and aim each ray at the correspon
 
 ## Try it
 
+For a shot going into an edit, distinguish the numbered files from the usable range. With six extra frames before the cut and numbering from zero, file 0006 is the first picture in the cut. Evaluate the motion six frames before its intended start for file 0000. A stateful simulation may need an earlier start to produce those frames. Supply the first usable frame, first excluded frame, frame rate and sync cue with the sequence.
+
 At 24 fps a 180° shutter spans 1/48 s. Render a fast passing fin and a stationary rail. Compare one, four and eight temporal samples. With four samples per frame, two seconds require 48 output frames and 192 scene evaluations. A single still per frame remains a useful baseline for diagnosing timing.
 
 For a contiguous sequence of display-ready, even-sized SDR frames beginning at zero and a matching stereo track, a local encoding trial can use the following commands. Keep a high-precision master when further grading is needed.

@@ -14,6 +14,8 @@
 
 A 4K target determines output size. It leaves the modelling method open. The right test is whether the chosen path can deliver the closest view, required motion and next edit.
 
+3D Library can deliver the shot on its own. For a longer edit, [Video Library](https://github.com/burconsult/Video-Library) can set the timing and assemble the cut. For an interactive page, [Design Library](https://github.com/burconsult/Design-Library) can lay out the controls. Test the closest pose with those controls visible before committing to the camera move.
+
 ## Tide · a shot built entirely in code
 
 [![A wave of brass vanes in a gallery, rendered from procedural Three.js geometry.](docs/tide.png)](docs/tide.mp4)
@@ -42,7 +44,7 @@ The idea came from [OpenAI’s Afterlight article](https://developers.openai.com
 
 | If you’re working on… | Start here | What to check |
 | --- | --- | --- |
-| A film or simulation | [Shot brief](skills/3d-library/references/production/shot-brief/guide.md) · [Timing](skills/3d-library/references/production/timeline/guide.md) · [Offline capture](skills/3d-library/references/production/offline-capture/guide.md) | Contact, repeatable motion and output quality |
+| A 3D shot or simulation | [Shot brief](skills/3d-library/references/production/shot-brief/guide.md) · [Timing](skills/3d-library/references/production/timeline/guide.md) · [Offline capture](skills/3d-library/references/production/offline-capture/guide.md) | Contact, repeatable motion and output quality |
 | A room, building or street | [Reference to blockout](skills/3d-library/references/scene/blockout/guide.md) · [Modular buildings](skills/3d-library/references/authoring/modular-building/guide.md) | Openings, human scale and the return view |
 | A Blender model | [Hard surfaces](skills/3d-library/references/authoring/hard-surface/guide.md) · [Organic forms](skills/3d-library/references/authoring/organic-model/guide.md) · [Rigging](skills/3d-library/references/authoring/rig-animation/guide.md) | Silhouette, edge reflections and joint contact |
 | An asset handoff | [GLB inspection](skills/3d-library/references/pipeline/inventory/guide.md) · [CAD and BIM](skills/3d-library/references/pipeline/cad-bim/guide.md) · [OpenUSD](skills/3d-library/references/pipeline/usd/guide.md) | Dimensions, pivots and named parts after export |
